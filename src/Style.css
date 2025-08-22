@@ -1,0 +1,638 @@
+/* Google Fonts */
+@import url(https://fonts.googleapis.com/css?family=Anonymous+Pro);
+
+*{
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+     text-decoration: none;
+}
+/* Navbar base style */
+.nav {
+  background-color: #ffffff;
+  position: fixed;
+  height: 20vh;
+  color: black;
+  outline: none;
+  border: none;
+  top: 0;
+  right: 0px;
+  z-index: 1000;
+  /* border: 1px solid red; */
+  width: 100%;
+}
+
+/* Navigation list default */
+.navul {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 30px;
+  position: absolute;
+  left: 260px;
+  top: 40px;
+  font-size: 25px;
+  font-weight: 444;
+  max-width: 100%;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .nav {
+    height: auto;
+    padding-bottom: 1rem;
+  }
+
+  .navul {
+    position: static;
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 18px;
+    gap: 12px;
+    padding: 10px 0 0 15px;
+  }
+
+  .logo img {
+    max-width: 90px;
+    height: auto;
+  }
+  .hamicon{
+    margin-left: auto;
+  }
+}
+.navul li{
+  padding: 2px 5px;
+  cursor: pointer;
+  text-decoration: none;
+
+}
+.navul a{
+  text-decoration: none;
+  color: black;
+}
+.navul li:hover{
+  color:white;
+  background-color: black;
+  border-radius: 5px;
+}
+.navul a {
+  text-decoration: none;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.navul li:hover,
+.navul a:hover,
+.navul a:active {
+  color: white;
+  background-color: black;
+  border-radius: 5px;
+}
+
+.navul a:active .material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 1000,
+  'GRAD' 0,
+  'opsz' 48;
+  font-size: 30px;
+  margin-top: 5px;
+}
+.search{
+  /* border: 1px solid black; */
+  outline: none;
+  border-radius: 5px;
+  margin-top: 2px;
+}
+.lastchild{
+  border: 0px white;
+  position: absolute;
+  right: 0px;
+  top:40px
+}
+.HomeContainer{
+  margin-top: 80px;
+}
+
+.home{
+    /* border:1px solid red; */
+    width: 100%;
+    height: 150vh;
+    /* background-image: url(/public/mainposter.jpg.jpg); */
+    background-size: 100%;
+    position: relative;
+    margin-bottom: 20px;
+}
+.innerheading{
+    font-size: 50px;
+    position: absolute;
+    top:200px;
+    display: flex;
+    color:white;
+    font-weight: 666;
+    width: 500px;
+    /* flex-wrap: wrap; */
+
+  
+  
+  
+/* border: 1px solid red; */
+
+
+
+
+
+
+}
+
+nav .nav-item {
+  text-decoration: none;
+  transition: all 0.8s;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.nav-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #A6A6A6;
+  clip-path: circle(0 at center);
+  transition: clip-path 0.8s;
+  z-index: -1;
+}
+
+.nav-item:hover::before {
+  clip-path: circle(100% at center);
+}
+
+.logo{
+    /* margin-left:40px; */
+    width: 130px;
+    height: 0px;
+    background-size: contain;
+    position: absolute;
+    left: 30px;
+    top:10px
+    /* border: 1px solid red; */
+
+}
+.innerButton{
+    background-color: black;
+    color: white;
+    /* border : 1px solid red; */
+    position: absolute;
+    top:350px;
+    width: 200px;
+   border-radius: 10px; 
+   left:0px;
+/* bottom: 10px; */
+padding: 10px;
+
+}
+
+.home-carousel {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.bg-slide {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+}
+
+.slide1 {
+  background-image: url('/public/mainposter.jpg.jpg'); /* replace with your actual image path */;
+  width: 100%;
+  height: 100vh;
+}
+
+.slide2 {
+  background-image: url('/public/mainposter2.jpg');
+   width: 100%;
+  height: 100vh;
+}
+.slide3{
+     background-image: url('/public/mainposter3.jpg');
+   width: 100%;
+  height: 100vh;
+  background-size: contain;
+
+
+}
+.slide4{
+     background-image: url('/public/mainposter4.jpg');
+   width: 100%;
+  height: 100vh;
+  background-position: center;
+ background-size: contain;
+
+
+}
+
+.carousel-caption {
+  top: 30%;
+  transform: translateY(-30%);
+  bottom: auto;
+  left: 10%;
+  right: auto;
+  /* border: 1px solid red; */
+}
+
+
+
+
+.carousel-control-prev {
+  left: 2px!important;
+}
+
+.carousel-control-next {
+  right: 2px!important;
+  /* border: 1px solid red; */
+}
+
+/* grid box */
+
+.watchcartimg{
+  height: 200px;
+  width: 200px;
+  /* background-color: red; */
+}
+
+/* luxury page */
+.headingSection{
+  width: 100%;
+  height: 20vh;
+  /* border: 1px solid red; */
+}
+
+.luxuryWatch{
+  margin-top: 80px;
+}
+
+
+/* product pagfe */
+.product{
+   margin-top: 80px;
+}
+/* smartwatch */
+.smart-watch{
+  margin-top: 80px;
+}
+
+/* sports watrch */
+.sports-Watch{
+  margin-top: 80px;
+}
+.newArrivalSection{
+  /* border-color: red; */
+  margin-top: 80px;
+  /* padding-top: 20px; */
+
+}
+
+
+.newArrivals{
+  display: grid;
+  grid-template-columns:1fr 1fr  1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr ;
+  /* border: 1px solid red; */
+  gap:10px;
+}
+
+
+/* animation for new arrival */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+  75%{
+    transform: rotate(0deg);
+  }
+  100%{
+    transform: rotate(0deg);
+  }
+}
+
+.animate-bounce {
+  animation: bounce 1.2s infinite;
+}
+
+@keyframes content {
+    0%{
+    width: 0%;
+    overflow: hidden;
+  }
+  10%{
+    width: 10%;
+    overflow: hidden;
+  }
+  20%{
+    width: 20%;
+    overflow: hidden;
+  }
+   30%{
+    width: 30%;
+    overflow: hidden;
+  }
+   40%{
+    width: 40%;
+    overflow: hidden;
+  }
+  50%{
+    width: 50%;
+    overflow: hidden;
+  }
+   60%{
+    width: 62.5%;
+    overflow: hidden;
+  }
+  
+
+}
+
+.animate-content {
+  display: inline;
+  overflow: hidden;
+  white-space: nowrap;
+  animation: content 3s steps(10) infinite alternate;
+}
+
+.card:hover{
+  background-color: rgba(128, 128, 128, 0.151);
+  /* color: white;; */
+  z-index: 0;
+}
+/* 
+.footerSection{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr ;
+  padding: 20px;
+  grid-template-rows: 1fr;
+  border: 1px solid red;
+  width: 100%;
+  height: 60vh;
+}
+.footerSection div{
+  border: 1px solid rgb(245, 241, 241);
+  gap: 5px;
+  list-style: none;
+} */
+ footer{
+  height: 68vh;
+  z-index: 1000;
+  padding: 80px;
+  position: relative;
+  margin-top: 0px;
+  background-color: #555555;
+ }
+ footer ul li{
+  list-style: none;
+  margin:5px 0px;
+ }
+ footer a{
+  color:white
+ }
+  footer .icons{
+    /* border: 1px solid white; */
+    position: absolute;
+    bottom: 170px;
+    right:120px;
+    width: 20%;
+    font-size: larger;
+  }
+  .footerlogo{
+    /* border: 1px solid white; */
+    position: absolute;
+    top:40px;
+    left: 40px;
+    width: 150px;
+    height: 130px;
+    object-fit: contain;
+  }
+  footer .companyInfo{
+    position: absolute;
+    top:190px;
+    left: 50px;
+    /* border: 1px solid white; */
+  }
+  footer .footerul li:hover{
+    color:white;
+  }
+
+
+  /* best seller */
+  .RolexVideo{
+    width: 100%;
+    height:fit-content;
+    object-fit: fill;
+  }
+ .bestSellerDisciption{
+  font-size: 20px;
+  font-weight: 600;
+ }
+ .watchnameBest{
+  /* border: 1px solid white; */
+  /* line-height: 20px; */
+  /* position: absolute; */
+  /* top:100px; */
+  /* height: 200px; */
+  position: absolute;
+  top:100px;
+    margin: 70px 0px;
+
+ }
+ .WatchNameBestHeading{
+  font-size: 30px;
+ }
+ .bestContainer{
+  margin-top: 80px;
+ }
+
+ /* aboutUs */
+ .aboutSection{
+  margin-top: 80px;
+ }
+ .ContactSection{
+  margin-top: 80px;
+ }
+ 
+ .choose-card {
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.choose-card:hover {
+  background: linear-gradient(90deg, #007bff, #6610f2);
+  color: #fff;
+  transform: translateY(-5px);
+  transform: rotateY(right);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.choose-card:hover h5,
+.choose-card:hover p {
+  color: #fff !important;
+}
+
+ 
+
+
+
+
+
+/* Cursor */
+.cursor{
+    position: relative;
+    width: 24em;
+    margin: 0 auto;
+    border-right: 2px solid rgba(255,255,255,.75);
+    font-size: 30px;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    transform: translateY(-50%);    
+}
+/* Animation */
+.typewriter-animation {
+  animation: 
+    typewriter 5s steps(50) 1s 1 normal both, 
+    blinkingCursor 500ms steps(50) infinite normal;
+}
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+@keyframes blinkingCursor{
+  from { border-right-color: rgba(255,255,255,.75); }
+  to { border-right-color: transparent; }
+}
+
+
+/* signup */
+/* .signupContainer{
+  background-image: url(/SignUpImage.jpg);
+} */
+
+/* offcanvas */
+/* Override Bootstrap's default offcanvas backdrop color */
+/* Apply blur effect to offcanvas backdrop */
+.offcanvas-backdrop.show {
+  background-color: rgba(0, 0, 0, 0.3); /* You can adjust this color */
+  /* backdrop-filter: opacity(0.9); /* This adds the blur effect */
+  /* -webkit-backdrop-filter: opacity(0.9); For Safari support */ 
+}
+
+/* WatchDetail */
+.watchDetaill-container{
+  margin-top: 120px;
+}
+/* Classic watch */
+.classicAnalogWatch{
+  margin-top: 80px;
+}
+/* digital watch */
+.digitalWatch{
+  margin-top: 80px;
+}
+/* kids watch */
+.kidsWatch{
+  margin-top: 80px;
+}
+/* checkOutpage */
+.checkContainer{
+  margin-top: 80px;
+}
+
+  /* checkoutButtom in navbar */
+  .checkOutbutton{
+    margin-top: 40%; 
+    /* border: 1PX SOLID red; */
+    padding: 20px;
+    /* margin-bottom: -30px; */
+    /* position: relative; */
+    /* bottom: 0% */
+    ;
+  }
+
+.videoContent {
+  top: 40%;
+  left: 20%;
+  z-index: 10;
+  font-size: 50px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+
+/* Small devices (phones, less than 576px) */
+@media (max-width: 575.98px) {
+  .videoContent {
+    font-size: 24px;
+    top: 35%;
+    left: 50%;
+  }
+}
+
+/* Medium devices (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .videoContent {
+    font-size: 30px;
+    top: 36%;
+    left: 50%;
+  }
+}
+
+/* Tablets (768px and up) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .videoContent {
+    font-size: 40px;
+    top: 38%;
+    left: 50%;
+  }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  .videoContent {
+    font-size: 50px;
+    top: 40%;
+    left: 50%;
+  }
+}
+.ScrollTop{
+  text-decoration: none; 
+  padding: 2px;
+  border-radius: 10px;
+
+}
+.ScrollTop:hover,
+.ScrollTop::selection{
+  color:rgba(35, 8, 8, 0.766);
+  background-color: whitesmoke;
+}
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
